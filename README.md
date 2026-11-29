@@ -87,10 +87,9 @@ Host settings such as movement, rules, killstreaks and perks can only be changed
 ## Credits
 
 - **[punishedbugra](https://github.com/punishedbugra)** (Steam: landocalrissian), creator of gw4x.
-- **Guy Montag**, for MW Mechanics and Modern Wokefare Classic, used and adapted with his permission.
-- **Moka**, for the localization files and the previous rewrite of the MW2 HUD.
-- **Echo000**, for Saluki.
-- The author of the AC-130 and Predator particles and materials, used with permission.
+- **[Guy Montag](https://github.com/TheWitness44)**, for MW Mechanics and Modern Wokefare Classic, used and adapted with his permission.
+- **[Moka](https://github.com/MokaAkashiya85)**, for the localization files and the previous rewrite of the MW2 HUD.
+- *[echo000](https://github.com/echo000)**, for Saluki.
 - The **[IW4x](https://iw4x.io)** team, for the inspiration.
 - **Infinity Ward** and **Activision**, for Modern Warfare 2.
 
