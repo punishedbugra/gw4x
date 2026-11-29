@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/cobra_pilot_woodland_lod_sp_col"
+
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/cobra_pilot_woodland_lod_sp_nml"
+}

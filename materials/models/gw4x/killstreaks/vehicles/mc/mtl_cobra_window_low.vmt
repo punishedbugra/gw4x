@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gw4x/killstreaks/vehicles/mc/mtl_cobra_window_low"
+	"$translucent" "1"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/cobra_window_mip_nml"
+}

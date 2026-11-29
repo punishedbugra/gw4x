@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+    "$basetexture" "gw4x/killstreaks/support/lightning"
+    "$additive" "1"
+    "$translucent" "1"
+    "$vertexalpha" "1"
+    "$vertexcolor" "1"
+}

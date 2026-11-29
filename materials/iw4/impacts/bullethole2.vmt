@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "iw4/impacts/bullethole2"
+    "$decal" "1"
+    "$decalscale" ".08"
+    "$translucent" "1"
+}

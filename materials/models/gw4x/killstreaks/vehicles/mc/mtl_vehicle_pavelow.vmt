@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/pavelow_col"
+
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/pavelow_nml"
+}

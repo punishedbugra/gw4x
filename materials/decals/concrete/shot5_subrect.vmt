@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+ "$basetexture" "iw4/impacts/impact_concrete02_col"
+ "$decal" "1"
+ "$translucent" "1"
+ "$color" "[0.72 0.72 0.72]"
+ "$decalscale" "0.1"
+}

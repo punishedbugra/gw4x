@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/cobra_clr"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/cobra_nml"
+}

@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/exp_fireball_atlas"
+ "$additive" "1"
+ "$nocull" "1"
+ "$clamps" "1"
+ "$clampt" "1"
+}

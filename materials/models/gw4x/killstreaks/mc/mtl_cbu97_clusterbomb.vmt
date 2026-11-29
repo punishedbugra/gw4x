@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/gw4x/killstreaks/mc/mtl_cbu97_clusterbomb"
+ "$bumpmap" "models/gw4x/killstreaks/mc/mtl_cbu97_clusterbomb_normal"
+}

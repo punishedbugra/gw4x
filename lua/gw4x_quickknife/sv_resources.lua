@@ -1,0 +1,20 @@
+for _,path in ipairs({
+"materials/models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife.vmt",
+"materials/models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife.vtf",
+"materials/models/weapons/mw2stabby/knife/weapon_bolo_knife_nrml.vtf",
+"materials/models/weapons/mw2stabby/knife/~weapon_bolo_knife_spec-rgb&w~63334b43.vtf",
+"materials/vgui/hud_commando_knife.png",
+"models/weapons/mw2_stabby/mw2knife.dx80.vtx",
+"models/weapons/mw2_stabby/mw2knife.dx90.vtx",
+"models/weapons/mw2_stabby/mw2knife.mdl",
+"models/weapons/mw2_stabby/mw2knife.vvd",
+"sound/h2h_knife_impact_other1.wav",
+"sound/h2h_knife_impact_other2.wav",
+"sound/h2h_knife_impact_other3.wav",
+"sound/h2h_knife_slice1.wav",
+"sound/h2h_knife_slice2.wav",
+"sound/h2h_knife_stab1.wav",
+"sound/h2h_knife_stab2.wav",
+"sound/h2h_knife_swing1.wav",
+"sound/h2h_knife_swing2.wav"
+})do resource.AddFile(path)end

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gw4x/killstreaks/damaged_sentry/mc/mtl_weapon_sentry_minigun"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/sentry_minigun_nml"
+}

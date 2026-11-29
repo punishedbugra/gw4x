@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/hind_col"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/mi24p_hind_chernobyl_nml"
+}

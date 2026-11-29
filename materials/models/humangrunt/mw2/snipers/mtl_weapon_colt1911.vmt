@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "Models\humangrunt\mw2\snipers\mtl_weapon_colt1911"
+	"$phong" "1"
+//	"$phongexponent" "5"
+	"$phongalbedotint" "1"
+	"$phongboost" "0.2"
+	"$phongfresnelranges"	"[.5 1 48]"
+//	$translucent 1
+}
+
+

@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "Models\humangrunt\mw2\brazilian_militia\mtl_slum_civ_male_upper_body_ca"
+                "$bumpmap"    "Models\humangrunt\mw2\brazilian_militia\mtl_slum_civ_male_upper_body_ca_nml"
+	"$phong" "1"
+//	"$phongexponent" "5"
+	"$phongalbedotint" "1"
+	"$phongboost" "0.02"
+	"$phongfresnelranges"	"[.5 1 48]"
+//	$translucent 1
+
+	$detail Models\humangrunt\mw2\brazilian_militia\detail_cream_col
+	$detailscale 3
+	$detailblendfactor 1.5
+}
+
+

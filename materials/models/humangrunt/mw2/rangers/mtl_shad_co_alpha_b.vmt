@@ -1,0 +1,20 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "Models\humangrunt\mw2\rangers\mtl_shad_co_alpha_b"
+                "$bumpmap"    "Models\humangrunt\mw2\rangers\mtl_shad_co_alpha_b_nml"
+	"$phong" "1"
+	"$phongalbedotint" "1"
+	$translucent 1
+
+	"$rimlight" "1"										
+	"$rimlightexponent" "20"							
+	"$rimlightboost" "0.3"
+	$phongexponenttexture "Models\humangrunt\mw2\rangers\mtl_shad_co_alpha_b_spec"
+	
+	"$phongexponent" "1"
+	"$phongboost" "2"	
+	"$phongfresnelranges"	"[0.2 0.2 0.2]"
+	"$halflambert" "1"
+}
+
+

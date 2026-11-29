@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/apache_decals_col"
+    "$translucent" "1"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/vehicle_apache_decals_nml"
+}

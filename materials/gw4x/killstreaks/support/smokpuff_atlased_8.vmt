@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/smokpuff_atlased_8"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+}

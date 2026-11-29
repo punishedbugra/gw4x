@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/littlebird_body_col"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/little_bird_body_nml"
+}

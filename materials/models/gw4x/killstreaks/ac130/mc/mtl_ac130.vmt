@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/ac130/mc/vehicle_ac130_col"
+    "$bumpmap" "models/gw4x/killstreaks/ac130/mc/xpec_ac130_nml"
+}

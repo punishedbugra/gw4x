@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/pavelow_glass_col"
+
+    "$translucent" "1"
+
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/pavelow_glass_nml"
+}

@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+ "$basetexture" "iw4/impacts/crater_dirt"
+ "$translucent" "1"
+ "$decal" "1"
+ "$decalscale" "0.23"
+}

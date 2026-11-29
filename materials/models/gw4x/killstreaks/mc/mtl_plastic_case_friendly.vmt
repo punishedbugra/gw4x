@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/gw4x/killstreaks/mc/mtl_plastic_case_friendly"
+ "$bumpmap" "models/gw4x/killstreaks/mc/mtl_plastic_case_friendly_normal"
+}

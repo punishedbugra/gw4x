@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/exp_spark"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+ "$additive" "1"
+}

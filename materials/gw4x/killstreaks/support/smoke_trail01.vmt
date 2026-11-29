@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/smoke_trail01"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+}

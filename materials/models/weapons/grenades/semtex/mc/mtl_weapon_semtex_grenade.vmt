@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/weapons/grenades/semtex/mc/mtl_weapon_semtex_grenade"
+ "$bumpmap" "models/weapons/grenades/semtex/mc/mtl_weapon_semtex_grenade_normal"
+}

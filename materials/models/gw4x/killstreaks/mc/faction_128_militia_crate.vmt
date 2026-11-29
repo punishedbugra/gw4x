@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+ "$basetexture" "models/gw4x/killstreaks/mc/faction_128_militia_crate"
+ "$translucent" "1"
+ "$decal" "1"
+}

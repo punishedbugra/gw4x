@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/flare_halogen_glw"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+ "$additive" "1"
+}

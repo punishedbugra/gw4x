@@ -1,0 +1,20 @@
+VertexlitGeneric
+{
+	$basetexture	"models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife"
+	"$bumpmap" "models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife"
+	$phongexponenttexture "models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife"
+	$envmapmask "models/weapons/mw2stabby/knife/mc_mtl_weapon_bolo_knife"
+	
+	"$blendtintbybasealpha" "1"
+	"$phong" "1"
+	"$phongboost" "1"
+	"$phongalbedotint" "2"
+	"$PhongFresnelRanges" "[ 2 5 4 ]"
+	"$envmap" "env_cubemap"
+//	"$basemapalphaenvmapmask" "1"
+	$normalmapalphaenvmapmask 1
+	$envmapfresnel "0.01"
+	$envmaptint "[ .01 .01 .01 ]"
+
+	"$nocull" "1"
+}

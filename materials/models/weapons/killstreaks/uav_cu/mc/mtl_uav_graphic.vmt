@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/weapons/killstreaks/uav_cu/mc/mtl_uav_graphic"
+	"$model" "1"
+	"$translucent" "1"
+}

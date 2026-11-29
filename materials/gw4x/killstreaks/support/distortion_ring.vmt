@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gw4x/killstreaks/support/distortion_ring"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+ "$additive" "1"
+ "$nocull" "1"
+}

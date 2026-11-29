@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/hellfire_missile_col"
+
+    "$translucent" "1"
+
+}

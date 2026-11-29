@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "Models\humangrunt\mw2\brazilian_militia\mtl_opforce_militia_upper_body_ab_wht"
+                "$bumpmap"    "Models\humangrunt\mw2\brazilian_militia\mtl_opforce_militia_upper_body_aa_blk_nml"
+	"$phong" "1"
+//	"$phongexponent" "5"
+	"$phongalbedotint" "1"
+	"$phongboost" "0.03"
+	"$phongfresnelranges"	"[.5 1 48]"
+//	$translucent 1
+}
+
+

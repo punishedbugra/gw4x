@@ -1,0 +1,9 @@
+"LightmappedGeneric"
+{
+ "$basetexture" "iw4/impacts/impact_mud_splash01"
+ "$translucent" "1"
+ "$color" "[0.72 0.72 0.72]"
+ "$decal" "1"
+ "$decalscale" "0.105"
+ "$bumpmap" "iw4/impacts/impact_mud_splash01_nml"
+}

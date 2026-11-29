@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/gw4x/killstreaks/vehicles/mc/littlebird_glass_col"
+    "$translucent" "1"
+    "$bumpmap" "models/gw4x/killstreaks/vehicles/mc/little_bird_glass_nml"
+}

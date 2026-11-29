@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "iw4/impacts/blood_spatter01_col"
+ "$translucent" "1"
+ "$decal" "1"
+ "$decalscale" "0.2"
+ "$bumpmap" "iw4/impacts/blood_spatter01_nml"
+}

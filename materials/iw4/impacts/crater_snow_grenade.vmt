@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+ "$basetexture" "iw4/impacts/crater_snow_grenade"
+ "$translucent" "1"
+ "$decal" "1"
+ "$decalscale" "0.23"
+}
